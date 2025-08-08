@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Peso Ideal</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- 🧱 INICIO DE ESTRUCTURA HTML -->
+<div class="container">
+    <h2>Calculadora de Peso Ideal</h2>
+
+    <!-- Campo para ingresar el peso -->
+    <label for="peso">Cual Es Tu Peso (kg):</label><br>
+    <input type="number" id="peso" placeholder="Ej: 70"><br>
+
+    <!-- Campo para ingresar la altura -->
+    <label for="altura">Cual Es Tu Altura (m):</label><br>
+    <input type="number" id="altura" step="0.01" placeholder="Ej: 1.70"><br>
+
+    <!-- Botón para calcular -->
+    <button onclick="calcularIMC()">Calcular</button>
+
+    <!-- Imagen de estado visual -->
+    <img id="imagenEstado" src="" alt="Estado de salud" style="width: 100%; max-width: 250px; display: none; margin-top: 20px;">
+
+    <!-- Zona donde se mostrará el resultado -->
+    <div id="resultado"></div>
+
+    <!-- Zona donde se mostrarán las recomendaciones -->
+    <div id="recomendaciones"></div>
+</div>
+<!-- 🧱 FIN DE ESTRUCTURA HTML -->
+
+<script src="funciones.js"></script>
+</body>
+</html>

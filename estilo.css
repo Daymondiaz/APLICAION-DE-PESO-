@@ -1,0 +1,76 @@
+/* 🌈 Paleta de colores utilizada */
+:root {
+    --color1: #0069c0; /* Azul oscuro */
+    --color2: #2196f3; /* Azul claro */
+    --color3: #97e9ff; /* Azul pastel */
+    --color4: #7f00b2; /* Púrpura oscuro */
+    --color5: #ab3ed8; /* Púrpura claro */
+}
+
+/* Estilo general del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color3); /* Fondo con color azul pastel */
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Estilo del contenedor principal */
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+/* Estilo de los campos de entrada */
+input {
+    padding: 10px;
+    margin: 10px 0;
+    width: 90%;
+    font-size: 16px;
+    border: 2px solid var(--color1); /* Borde azul oscuro */
+    border-radius: 5px;
+}
+
+/* Estilo del botón */
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: var(--color4); /* Fondo púrpura oscuro */
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Efecto hover del botón */
+button:hover {
+    background-color: var(--color5); /* Cambio a púrpura claro */
+}
+
+/* Estilo del resultado */
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    color: var(--color2); /* Azul claro para el texto */
+}
+
+/* Estilo de las recomendaciones */
+#recomendaciones {
+    margin-top: 15px;
+    text-align: left;
+    font-size: 14px;
+    color: var(--color1); /* Azul oscuro para las recomendaciones */
+}
+#imagenEstado {
+    display: none;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 250px;
+}
